@@ -27,7 +27,8 @@ Formation : Licence pro Cybersécurité et DevOps, Université d'Évry Paris-Sac
 | [Schéma réseau](https://github.com/samy-amrani/portfolio-infra/tree/main/schema-reseau) | VLAN, plan d'adressage et règles de filtrage d'une PME |
 | [Fiches de procédure N2](https://github.com/samy-amrani/portfolio-infra/tree/main/procedures) | Poste sans réseau, compte AD verrouillé, partage inaccessible |
 | [Lab de supervision](https://github.com/samy-amrani/portfolio-infra/tree/main/lab-supervision) | 🧭 Lab guidé, prise en main en cours : Docker, Ansible, Prometheus, Grafana |
-| Labs [Active Directory](https://github.com/samy-amrani/portfolio-infra/tree/main/lab-active-directory) et [Azure](https://github.com/samy-amrani/portfolio-infra/tree/main/az-104-labs) | 📋 Prévus : scripts et modèle Bicep prêts, exercices à faire |
+| [Lab Active Directory](https://github.com/samy-amrani/portfolio-infra/tree/main/lab-active-directory) | 🧭 Lab guidé, prise en main en cours : domaine Samba AD sous Docker, OU, groupes, partage, GPO |
+| [Labs Azure](https://github.com/samy-amrani/portfolio-infra/tree/main/az-104-labs) | 📋 Prévus : scripts et modèle Bicep prêts, exercices à faire |
 
 ## 📚 En ce moment
 
